@@ -160,9 +160,3 @@ for (let i = 0; i < 25; i++) {
 
 </body>
 </html>
-"""
-
-Path("rose.html").write_text(html, encoding="utf-8")
-
-print("Your rose webpage is ready! 🌹")
-print("File created: rose.html")
