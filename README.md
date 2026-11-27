@@ -1,6 +1,3 @@
-from pathlib import Path
-
-html = r"""
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -128,9 +125,7 @@ button:hover {
     <h1>A Little Gift for You 🌹</h1>
 
     <p class="message">
-        Some flowers don't need a special occasion.<br>
-        These roses are simply a little reminder<br>
-        that someone thought of you today.
+        FOR MY HARDWORKING MAN!!
     </p>
 
     <div class="garden">
